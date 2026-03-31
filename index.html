@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/styles.css">
+    <title>Doodle Search</title>
+</head>
+<body>
+    <header>
+        <nav class="left-nav">
+            <a href="#">About</a>
+            <a href="#">Store</a>
+        </nav>
+        <nav class="right-nav">
+            <a href="#">Dmail</a>
+            <a href="#">Images</a>
+            <a href="#">Sign In</a>
+        </nav>
+        <h1>Doodle Search</h1>
+    </header>
+    <main>
+        <form id="search-form">
+            <input type="search" id="search-input" placeholder="Search for doodles...">
+            <button type="submit">Search</button>
+            <button type="random">I'm Feeling Lucky</button>
+        </form>
+        <div id="results"></div>
+    </main>
+    <script>
+        document.getElementById('search-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const query = document.getElementById('search-input').value;
+            // Placeholder for search functionality
+            document.getElementById('results').innerHTML = `<p>Searching for: ${query}</p>`;
+        });
+
+        document.querySelector('button[type="random"]').addEventListener('click', function(event) {
+            event.preventDefault();
+            // Placeholder for "I'm Feeling Lucky" functionality
+            document.getElementById('results').innerHTML = `<p>Feeling lucky!</p>`;
+        });
+    </script>
+    <footer>
+        <nav class="left-nav">
+            <a href="#">Advertising</a>
+            <a href="#">Business</a>
+            <a href="#">How Search works</a>
+        </nav>
+        <nav class="right-nav">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Settings</a>
+        </nav>
+        <p>&copy; 2026 Doodle Search | Made with ❤️, HTML, &amp; CSS by <a href="https://www.jbridgesdesign.com" target="_blank" class="jbridgesdesign">J. Bridges Design</a></p>
+    </footer>
+</body>
+</html>
